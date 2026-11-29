@@ -18,7 +18,7 @@ Settled is not a marketplace and does not compete on finding clients. The idea i
 
 ### What is actually on Solana?
 
-When a draft is confirmed, Settled hashes the agreement fields and submits a Memo transaction on Solana devnet. The raw scope and personal details are not put in the Memo. A judge can inspect the devnet transaction from the agreement screen. This demonstrates a tamper-evident fingerprint, not a contract that enforces payment or proves that both parties agreed.
+When a draft is confirmed, Settled hashes the agreement fields and submits a Memo transaction on Solana devnet. The raw scope and personal details are not put in the Memo. A judge can inspect the devnet transaction from the agreement screen. This demonstrates a tamper-evident fingerprint, not a contract that enforces payment or proves that both parties agreed. A hash is not encryption; do not include sensitive material in agreement terms on the assumption that hashing hides it.
 
 ### Why use Solana instead of a normal database?
 
@@ -58,7 +58,7 @@ A user can create a local agreement draft, connect Phantom, record its fingerpri
 
 ### Which track fits the current build?
 
-The strongest fit is **Best App Overall on Solana**. The app is an open-source Solana consumer/workflow prototype with a concrete use case and a real devnet Memo transaction. It does not currently meet the specific integration claim for a partner prize track. Do not select a partner track unless that integration is actually built and shown in the demo.
+The strongest fit among the global categories is **Best App Overall on Solana**. The app is an open-source Solana workflow prototype with a concrete use case and a real devnet Memo transaction. Based on the submitted track list, no partner prize track is currently supported by an actual integration. Do not select a partner track unless that integration is built and shown in the demo. A South Africa local track may also fit if your registration/participation meets that station's rules; confirm eligibility in the event dashboard.
 
 ### What user validation do you have?
 
