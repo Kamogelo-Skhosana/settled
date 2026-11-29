@@ -37,3 +37,7 @@ For a real shared product, add authenticated Supabase storage and invitations, t
 ## Brand assets
 
 Settled’s vector logo and favicon, PWA app icons, and social preview image live in `public/`.
+
+## Hackathon notes
+
+See [JUDGE_QA.md](JUDGE_QA.md) for the demo script, honest capability boundaries, and answers to likely judge questions. Current track fit: **Best App Overall on Solana**. The build does not currently integrate the Firecrawl, ElevenLabs, Pollar, Byte, Supabase, or Solana Mobile partner products, so do not claim those partner tracks. The Solana devnet record is an agreement fingerprint only; it is not escrow, a payment, or proof of another party's consent.
