@@ -33,3 +33,7 @@ npm run dev
 - **Exchange rates:** entered by the user; estimates are not live quotes
 
 For a real shared product, add authenticated Supabase storage and invitations, then connect a payment provider after verifying its API, fees, compliance, and hackathon requirements.
+
+## Brand assets
+
+Settled’s vector logo and favicon, PWA app icons, and social preview image live in `public/`.
