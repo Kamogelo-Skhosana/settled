@@ -2,18 +2,20 @@
 
 **Clear agreements. Fair changes. Payments without surprises.**
 
-Settled is a freelancer-client agreement workspace prototype. It brings scope, revisions, no-response expectations, and payout clarity into one understandable workflow while using Solana as the verifiable transaction layer.
+Settled is an open-source freelancer agreement workspace. It makes the scope, included revisions, deadlines, client review window, scope changes, and payout assumptions visible in one workflow. The UI keeps blockchain details out of the ordinary work steps.
 
-## Current prototype
+## MVP demo
 
-- Supabase-inspired project dashboard and responsive layout
-- Sample agreements, milestones, revision counts, activity history, and payout estimates
-- Interactive project switching
-- Create an agreement draft
-- Propose a scope change with fee and timeline impact
-- Payout estimates clearly labeled as estimates
+- Create and save agreements in the browser
+- Record scope, amount, currency, deadline, revision allowance, and review window
+- Confirm an agreement by writing its SHA-256 fingerprint to Solana devnet using the Memo program
+- Propose scope changes with additional fee and timeline; approve or decline them in the demo workspace
+- Submit work and start the agreed review window
+- Record included revisions and flag an overdue response window without treating silence as acceptance
+- Estimate take-home pay using editable exchange rate and fee assumptions
+- Record a demo payment status without moving funds
 
-The current UI uses sample data. It does not yet connect to Supabase, a wallet, Solana, Pollar, or an exchange-rate provider. No real payments are made.
+Agreement text and personal details stay in browser storage. Only a hash of the agreement terms is sent in the Solana Memo transaction. A connected Phantom wallet and a small amount of devnet SOL are needed to confirm a transaction. Use devnet only.
 
 ## Run locally
 
@@ -22,18 +24,12 @@ npm install
 npm run dev
 ```
 
-## Planned architecture
+## Stack and current limits
 
-- **Web:** Vite, vanilla JavaScript prototype
-- **Data and auth:** Supabase (planned)
-- **Chain:** Solana devnet program and wallet connection (planned)
-- **Payments:** Pollar integration to be confirmed against its published API and track rules
-- **Private data:** Keep agreement details and files off-chain; anchor agreement version hashes and payment events on-chain
+- **Frontend:** Vite and vanilla JavaScript
+- **Chain:** Solana devnet, via `@solana/web3.js`; agreement fingerprint stored as a Memo transaction
+- **Storage:** browser local storage for the demo; no accounts or shared client workspace yet
+- **Payments:** payout estimator only; Pollar, escrow, and actual payment transfers are not connected
+- **Exchange rates:** entered by the user; estimates are not live quotes
 
-## Project principles
-
-- Users should not need blockchain knowledge to use the product.
-- Both parties explicitly approve changes before they alter an agreement.
-- Silence is handled according to a visible, agreed deadline; it is not treated as automatic proof that work was accepted.
-- Payout conversions and fees are estimates unless a payment provider confirms the final amount.
-- The project is open source and built for the Dev3pack Global Hackathon.
+For a real shared product, add authenticated Supabase storage and invitations, then connect a payment provider after verifying its API, fees, compliance, and hackathon requirements.
