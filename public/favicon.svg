@@ -1,5 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">Settled agreement seal</title>
+  <desc id="desc">Two signed agreement pages joined by a verified seal.</desc>
   <rect width="64" height="64" rx="18" fill="#173d30"/>
-  <path d="M45 16H28a8 8 0 0 0 0 16h8a8 8 0 0 1 0 16H19" fill="none" stroke="#f4fbf6" stroke-width="6" stroke-linecap="round"/>
-  <path d="m35 42 5 5 10-11" fill="none" stroke="#67d5a0" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M8 17h14c6 0 10 4 10 10v27L22 45H8z" fill="#f5f1e3"/>
+  <path d="M56 17H42c-6 0-10 4-10 10v27l10-9h14z" fill="#a8c9b8"/>
+  <path d="M13 25h10m-10 6h11m18-6h9m-9 6h9" stroke="#6f8e7d" stroke-width="2" stroke-linecap="round"/>
+  <path d="m32 25 12 11-12 12-12-12z" fill="#c77d53" stroke="#173d30" stroke-width="2"/>
+  <path d="m26.5 36 4 4 7.5-8" fill="none" stroke="#fffaf0" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M15 50h12m10 0h12" stroke="#d8e7dc" stroke-width="2.2" stroke-linecap="round"/>
 </svg>
